@@ -1,0 +1,72 @@
+site_name: Fundus Quality & DR Grading
+site_description: A visual guide to a master's thesis on fundus image screening and diabetic retinopathy grading.
+site_author: Rapeephat Yodsungnoen
+site_url: https://men31.github.io/Fundus-Quality-and-DR-Grading/
+repo_url: https://github.com/men31/Fundus-Quality-and-DR-Grading
+repo_name: men31/Fundus-Quality-and-DR-Grading
+edit_uri: ''
+theme:
+  name: material
+  language: en
+  font: false
+  icon:
+    logo: material/eye-outline
+  palette:
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.tracking
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - Image screening: screening.md
+  - DR grading: grading.md
+  - Thesis & code: resources.md
+plugins:
+  - search
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+extra_css:
+  - stylesheets/extra.css
+hooks:
+  - hooks/thesis.py
+watch:
+  - main.pdf
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/men31
+validation:
+  links:
+    not_found: warn
+    anchors: warn

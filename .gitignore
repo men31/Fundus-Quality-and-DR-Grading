@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+site/
+.legacy-html/
+.preview/
+/docs/assets/thesis.pdf

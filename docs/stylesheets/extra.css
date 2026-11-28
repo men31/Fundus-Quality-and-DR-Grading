@@ -1,0 +1,36 @@
+/* Material components with a shared research-portfolio palette. */
+:root { --md-text-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.md-typeset { font-size: .85rem; line-height: 1.75; }
+.md-typeset h1 { color: var(--md-default-fg-color); font-weight: 650; letter-spacing: -.025em; }
+.md-typeset h2 { font-weight: 600; }
+.md-typeset figure { margin: 1.8rem 0; width: 100%; }
+.md-typeset figure img { display: block; margin: auto; width: 100%; max-height: 38rem; object-fit: contain; background: white; border: 1px solid #e2e8ec; border-radius: .25rem; }
+.md-typeset figcaption { max-width: 100%; margin: .7rem auto 0; text-align: left; font-style: normal; color: var(--md-default-fg-color--light); font-size: .76rem; }
+.md-typeset .intro { font-size: 1.05rem; line-height: 1.7; }
+.md-typeset .byline { color: var(--md-default-fg-color--light); font-size: .78rem; }
+.md-typeset .grid.cards > ul > li { border-radius: .3rem; }
+.md-typeset table:not([class]) { font-size: .78rem; }
+@media (max-width: 600px) { .md-typeset { font-size: .85rem; } }
+
+[data-md-color-scheme="default"] { --md-primary-fg-color: #3446a0; --md-accent-fg-color: #007d80; --research-card-bg: #f3f5ff; --research-border: #d8def5; }
+[data-md-color-scheme="slate"] { --md-primary-fg-color: #3446a0; --md-accent-fg-color: #72ded1; --research-card-bg: #252e46; --research-border: #46516f; }
+.md-header { background: linear-gradient(110deg, #303e92, #176c80); }
+.md-tabs { background: #303e78; }
+.md-typeset .research-hero { padding: 2rem; margin: 0 0 2rem; border-radius: .8rem; background: linear-gradient(125deg, #26367c 0%, #3156a2 55%, #116c73 100%); color: #fff; box-shadow: 0 .5rem 1.6rem #16295720; }
+.md-typeset .research-hero h1 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.15; margin: .7rem 0 1rem; }
+.md-typeset .research-hero .byline { color: #e0e7ff; }
+.md-typeset .research-hero .hero-kicker { color: #c1f5e9; font-size: .7rem; letter-spacing: .07em; }
+.md-typeset .research-hero .md-button { border-radius: .35rem; color: #fff; border-color: #b5d3ec; margin: .25rem .3rem .25rem 0; }
+.md-typeset .research-hero .md-button--primary { color: #182e55; background: #bdf3e5; border-color: #bdf3e5; }
+.md-typeset .research-hero .md-button:hover { background: white; color: #182e55; border-color: white; }
+.md-typeset .research-hero .thesis-link { display: inline-block; color: #fff; text-decoration: underline; text-underline-offset: .2em; margin-top: .5rem; }
+.md-typeset .research-hero .headerlink { color: #c1f5e9; }
+.md-typeset .grid.cards > ul > li { border: 1px solid var(--research-border); border-top: .2rem solid #4d64ca; padding: 1.2rem; background: var(--research-card-bg); border-radius: .5rem; }
+.md-typeset .grid.cards > ul > li:nth-child(2) { border-top-color: #168b87; }
+.md-typeset .card-icon { display: inline-block; font-size: 1.5rem; color: var(--md-accent-fg-color); margin-right: .3rem; vertical-align: middle; }
+.md-typeset table:not([class]) th { background: var(--research-card-bg); }
+.md-typeset figure img { box-shadow: 0 .25rem 1rem #13213b12; }
+.md-typeset .md-button { border-radius: .3rem; }
+.md-typeset a:focus-visible { outline: 3px solid #f3b851; outline-offset: 3px; }
+@media (max-width: 600px) { .md-typeset .research-hero { padding: 1.2rem; } .md-typeset .research-hero .md-button { display: block; text-align: center; } }
+@media print { .md-typeset .research-hero { background: white; box-shadow: none; color: black; } .md-typeset .research-hero h1, .md-typeset .research-hero .byline, .md-typeset .research-hero .hero-kicker, .md-typeset .research-hero .thesis-link { color: black; } }
